@@ -111,18 +111,6 @@ This repository is a great study reference for:
 
 ---
 
-## Suggested repository names
-
-If you want a more marketable/professional repository name, here are good options:
-
-1. **CopaJS-Playground** (recommended)
-2. **FootballLineupLab**
-3. **TacticalBoardJS**
-4. **SquadBuilderJS**
-5. **WorldCupFrontendLab**
-
----
-
 ## Academic context
 
 Originally developed as a coursework project for the Web Development discipline at **IFSP – Catanduva**, this codebase is a valuable demonstration of practical front-end fundamentals applied to a football-themed domain.
