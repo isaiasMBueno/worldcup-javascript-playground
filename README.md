@@ -1,4 +1,4 @@
-# CopaJS Playground
+# WorldCup Javascript Playground
 
 A front-end educational project that explores how JavaScript can model, visualize, and interact with football squad data in a playful and highly visual way.
 
